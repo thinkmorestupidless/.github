@@ -1,0 +1,40 @@
+name: Bug
+description: Something does what it should not, or does not do what the documentation says.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: A vulnerability is not reported here. See the security policy.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: What you saw, with the exact error text or log lines.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: And where that expectation comes from, a documentation page if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The smallest sequence of commands or code that shows it.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The release or the commit.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, language and runtime versions, and how it is run (locally, in Kubernetes, in CI).
