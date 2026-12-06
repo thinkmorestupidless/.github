@@ -13,7 +13,7 @@ states only what is its own.
 ## The repositories these cover
 
 - **ankka**: `ankka`, `ankka-flow`, `ankka-satisfaction`, `ankka-reasoning`, `ankka-contrib`,
-  `ankka-predictions`, `cloudflow`, `speckit-bdd`.
+  `ankka-predictions`, `ankka-surface`, `cloudflow`, `speckit-bdd`.
 - **VOICE**: `voice`, `voice-website`.
 - **Produced from `ankka` on a release, never edited directly**: `ankka.g8`, `ankka-action`,
   `ankka-marketplace`, `homebrew-tap`, `ankka-go`. A report or a change for one of these goes to
